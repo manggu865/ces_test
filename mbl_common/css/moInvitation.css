@@ -15,7 +15,7 @@ hr{display:none}
 select{height:20px;border:1px solid #999;line-height:20px;vertical-align:top}
 
 /*Main*/
-.main{width:100%; height:100vh; background: url(http://img.hyundaidreamtour.com/images/agency/ces2024/ces2026_main_bg.png) no-repeat; background-size:cover; position: relative;}
+.main{width:100%; height:100vh; background: url(http://img.hyundaidreamtour.com/images/agency/ces2024/ces2027_main_bg.png) no-repeat; background-size:cover; position: relative;}
 .main #header{padding:20px 0; background:rgba(255, 255, 255, 0); border:none; position:fixed; left:0; right:0; top:0; z-index:998;transition: padding 0.3s;}
 .main #header:after{display:block; clear:both; content:'';}
 .main #header.fixed{background:rgba(255, 255, 255, 1); padding:20px 0;}
@@ -36,7 +36,7 @@ select{height:20px;border:1px solid #999;line-height:20px;vertical-align:top}
 #mainCont .cesmenu ul li a .icon img{height:100%;}
 #mainCont .cesmenu ul li a .mmtxt{line-height:20px;}
 #mainCont .cesmenu ul li:nth-child(2n){float:right;}
-#mainCont .cesmenu ul .mmTxt{font-family:'NotoSansB'; font-size:15px; color:#252C74;}
+#mainCont .cesmenu ul .mmTxt{font-family:'NotoSansB'; font-size:15px; color:#5A00A2;}
 
 .mainLogo{width:45%; position:absolute; bottom:10vw; left:50%; transform:translateX(-50%); height:4vh;}
 .mainLogo img{width:100%; }
@@ -214,6 +214,7 @@ span.d-arrow{width:10px; float:right; position:relative; background:url('http://
 /*현지정보*/
 .lasvegas .local_notice li{background: #F1F1F1;border-radius:8px; padding:12px;}
 .lasvegas .local_notice ul li + li{margin-top: 10px;}
+.lasvegas .sect span{color:#666666; font-size:13px}
 
 /*안전관리*/
 .safety .sect .hospital{margin-top:14px; zoom:1;}
