@@ -32,7 +32,7 @@ select{height:20px;border:1px solid #999;line-height:20px;vertical-align:top}
 #mainCont .cesmenu ul li{width:39vw; height:16vw; float: left; margin-bottom:3%; background:#EBEDF9; border-radius:8vw; position: relative;}
 #mainCont .cesmenu ul li  > a{display: block; width:100%; position: absolute; top:50%; transform: translateY(-50%);}
 #mainCont .cesmenu ul li  > a div{display: flex; justify-content: center; justify-items:center; align-items: center; gap:6px;} 
-#mainCont .cesmenu ul li a .icon{height:26px;} 
+#mainCont .cesmenu ul li a .icon{height:26px;}
 #mainCont .cesmenu ul li a .icon img{height:100%;}
 #mainCont .cesmenu ul li a .mmtxt{line-height:20px;}
 #mainCont .cesmenu ul li:nth-child(2n){float:right;}
@@ -214,7 +214,6 @@ span.d-arrow{width:10px; float:right; position:relative; background:url('http://
 /*현지정보*/
 .lasvegas .local_notice li{background: #F1F1F1;border-radius:8px; padding:12px;}
 .lasvegas .local_notice ul li + li{margin-top: 10px;}
-.lasvegas .sect span{color:#666666; font-size:13px}
 
 /*안전관리*/
 .safety .sect .hospital{margin-top:14px; zoom:1;}
